@@ -18,3 +18,18 @@
     margin-top: 10px;
     margin-bottom: 10px;
 } 
+#navbar {
+    border-style: solid;
+    text-align: center;
+    background-color: #ffe2838a;
+    margin-bottom: 2%;
+    padding: 10px;
+}
+#navbar a{
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+body{
+    margin: 0;
+}
