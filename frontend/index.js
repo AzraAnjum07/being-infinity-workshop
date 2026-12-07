@@ -1,16 +1,19 @@
 //alert("sup?");
 const users = [
     {
+        "id":1,
         "name":"John Doe",
         "image":"john.png",
         "gender":"Male"
     },
     {
+        "id":2,
         "name":"Jane Doe",
         "image":"jane.png",
         "gender":"Female"
     },
 ]
+
 var curid=0;
 function toggleUser() {
     if(curid==0)
